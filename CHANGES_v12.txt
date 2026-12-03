@@ -1,0 +1,10 @@
+NoteFlow Studio Pro v12 - changes from v11
+- Works fully OFFLINE: Tailwind CSS, pdf.js (+worker, cmaps, fonts), jsPDF, JSZip, Lucide icons and Inter font are now bundled in app/src/main/assets/lib and /fonts (v11 loaded them from the internet, so it broke without Wi-Fi).
+- Dock is now centred on wide screens and no longer runs under the page-number pill / off-screen.
+- Popover panels had no background (invalid Tailwind opacity class) - fixed.
+- Laser: tap "Laser" twice to set the timer (1-30 s) and colour; the menu was not wired before.
+- Files imported from the in-app Google/Drive browser now go through "Open Any File": DOCX, TXT etc. open correctly (v11 treated them as images and failed).
+- User text (sticky notes, file and notebook names) is HTML-escaped.
+- versionName 1.2 / versionCode 2.
+Not changed: annotations on PDF/image pages are not auto-saved across restarts (use Export Annotated PDF or Backup JSON).
+Tested in headless Chromium with the network disabled; not yet tested on the Android IFP.
